@@ -1,0 +1,297 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: rgb(172, 169, 169);;
+}
+header {
+  background-color:rgb(99, 98, 98);
+  color: #fff;
+  padding: 15px 0;
+  
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 2em;
+  margin-right: 20px;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+}
+
+header nav ul li {
+  margin-right: 20px;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: #fff;
+}
+.submenu .subdiv {
+  display: none;
+  position: absolute;
+  background-color:white;
+  border: 1px solid black;
+  border-top: none;
+  min-width: 100%;
+}
+
+.submenu:hover .subdiv {
+  display: block;
+}
+
+.subdiv a {
+  display: block;
+  padding: 10px 20px;
+  color:black;
+  text-decoration: none;
+}
+
+.subdiv a:hover {
+  background-color: #555;
+}
+
+
+
+.packages {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.package {
+  margin: 20px;
+  border: 1px solid white;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  background-color: white;
+}
+
+.package:hover {
+  transform: translateY(-5px);
+}
+
+.package img {
+  width: 80%;
+  height: auto;
+  padding:10px;
+  margin-left: 40px;
+}
+
+.package-details {
+  padding: 20px;
+}
+
+.package-details h2 {
+  margin-top: 0;
+}
+
+.package-details p {
+  margin-bottom: 10px;
+}
+.btn {
+  margin-left: 150px;
+  margin-top: 20px;
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+.price{
+  text-align: center;
+}
+footer {
+  background-color: #333;
+  color: #fff;
+  padding: 30px 0;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer-section {
+  flex: 1;
+  margin-right: 20px;
+}
+
+.footer-section h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-section.contact ul li span {
+  font-weight: bold;
+}
+
+.footer-bottom {
+  margin-top: 20px;
+  text-align: center;
+}
+</style>
+<body>
+    <header>
+    <div class="container">
+      <h1>Pet Paradise</h1>
+      <nav>
+        <ul>
+          <li><a href="Home.html">Home</a></li>
+          <li><a href="About us.html">About</a></li>
+          <li class="submenu">
+            <a href="#">Services</a>
+            <div class="subdiv">
+              <a href="Groom.html">Dog Grooming</a>
+              <a href="Training.html">Dog Training</a>
+              <a href="Food.html">Pet Food</a>
+              <a href="Accessories.html">Pet Accessories</a>
+            </div>
+          </li>
+          
+          <li><a href="contact us.html">Contact</a></li>
+          <li><a href="login.html">Login</a></li>
+          </a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+    
+    <section class="packages">
+      <div class="package">
+        <img src="image/electronic training.jpeg" alt="Puppy Training">
+        <div class="package-details">
+          <h2>Electronic Training</h2>
+          <p>This training is best used at a distance, when the dog’s proximity<br>
+            to the owner is far and a leash can’t be used effectively.</p>
+            <div class="price">
+          <p>Price: ₹3999</p></div>
+          <a href="basic_obedience_book.html" class="btn">Book Now</a>
+        </div>
+      </div>
+  
+      <div class="package">
+        <img src="image/relationship based training.jpeg" alt="Advanced Training">
+        <div class="package-details">
+          <h2>Relationship based training</h2>
+          <p>Relationship-based training requires more patience from both parties, <br>as its basis is building on the dog’s current successes.</p>
+          <div class="price">
+            <p>Price: ₹4599</p></div>
+          <a href="basic_obedience_book.html" class="btn">Book Now</a>
+        </div>
+      </div>
+  
+      <div class="package">
+        <img src="image/scientific training.jpeg" alt="Behavior Modification">
+        <div class="package-details">
+          <h2>Scientific Training</h2>
+          <p>Some researchers believe you should also condition dogs <br>to behave properly without rewarding them each time.</p>
+          <div class="price">
+            <p>Price: ₹4999</p></div>
+          <a href="basic_obedience_book.html" class="btn">Book Now</a>
+        </div>
+      </div>
+      <div class="package">
+        <img src="image/rival traning.jpeg" alt="Advanced Training">
+        <div class="package-details">
+          <h2>Rival Training</h2>
+          <p>Trainers will use other humans (or the owner) <br>as models for completing desired behavior and being rewarded for it.</p>
+          <div class="price">
+            <p>Price: ₹4000</p></div>
+          <a href="basic_obedience_book.html" class="btn">Book Now</a>
+        </div>
+      </div>
+  
+      <div class="package">
+        <img src="image/traditional training.jpeg" alt="Advanced Training">
+        <div class="package-details">
+          <h2>Traditional Dog Training</h2>
+          <p>However, modern research has shed light on the fact that dog packs<br> would rarely organize themselves into such a rigid, coherent system.</p>
+          <div class="price">
+            <p>Price: ₹6500</p></div>
+          <a href="basic_obedience_book.html" class="btn">Book Now</a>
+        </div>
+      </div>
+      </section>
+      <footer>
+        <div class="container">
+          <div class="footer-content">
+            <div class="footer-section about">
+              <h3>About Pet Paradise</h3>
+              <p>Pet Paradise is your one-stop destination<br> for all your pet needs. We strive to provide<br> the best care and products for your furry friends.</p>
+            </div>
+            <div class="footer-section links">
+              <h3>Quick Links</h3>
+              <ul>
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="r.dog food.html">Shop</a></li>
+                <li><a href="r.groom page.html">Services</a></li>
+                <li><a href="Contact us.html">Contact</a></li>
+              </ul>
+            </div>
+            <div class="footer-section contact">
+              <h3>Contact Us</h3>
+              <ul>
+                <li><span>Email:</span> info@petparadise.com</li>
+                <li><span>Phone:</span> +1 (555) 123-4567</li>
+                <li><span>Address:</span> 123 Pet Paradise Lane, City, Country</li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            &copy; 2024 Pet Paradise | Designed by Tithi,Shivani,Rohit
+          </div>
+        </div>
+      </footer>
+  
+      
+    
+  </body>
+  </html>

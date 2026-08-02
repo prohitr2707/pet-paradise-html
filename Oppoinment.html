@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+  body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-image: url('image/oppionment img.jpg');
+  background-size: cover;
+  
+  
+  
+
+}
+.containers {
+  width: 80%;
+  margin: 0 auto;
+
+}
+header {
+  background-color:rgb(99, 98, 98);
+  color: #fff;
+  padding: 1px 0;
+  
+}
+
+header .containers {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 2em;
+  margin-right: 20px;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+}
+
+header nav ul li {
+  margin-right: 20px;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: #fff;
+}
+.submenu .subdiv {
+  display: none;
+  position: absolute;
+  background-color:white;
+  border: 1px solid black;
+  border-top: none;
+  min-width: 100%;
+}
+
+.submenu:hover .subdiv {
+  display: block;
+}
+
+.subdiv a {
+  display: block;
+  padding: 10px 20px;
+  color:black;
+  text-decoration: none;
+}
+
+.subdiv a:hover {
+  background-color: #555;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50vh;
+  margin-left: 950px;
+  margin-top: 180px;
+  
+}
+
+.appointment-form {
+  background-color:transparent;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+h2 {
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 5px;
+}
+
+input, select, button {
+  margin-bottom: 10px;
+  padding: 10px;
+  border: transparent;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #404241;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #bf2626;
+}
+footer {
+  margin-top: 270px;
+  background-color: #333;
+  color: #fff;
+  padding: 10px ;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  margin-right: 900px;
+
+}
+.appointment-form{
+  margin-top: 250px;
+  margin-left: 1200px;
+  width: 60%;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer-section {
+  flex: 1;
+  margin-right: 20px;
+}
+
+.footer-section h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-section.contact ul li span {
+  font-weight: bold;
+}
+
+.footer-bottom {
+  margin-top: 20px;
+  text-align: center;
+}
+</style>
+<body>
+  <header>
+  <div class="containers">
+    <h1>Pet Paradise</h1>
+    <nav>
+      <ul>
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="about us.html">About</a></li>
+        <li class="submenu">
+          <a href="#">Services</a>
+          <div class="subdiv">
+            <a href="Groom.html">Dog Grooming</a>
+            <a href="Training.html">Dog Training</a>
+            <a href="Food.html">Pet Food</a>
+            <a href="Accessories.html">Pet Accessories</a>
+          </div>
+        </li>
+        
+        <li><a href="Contact us.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+  </header>
+  <div class="container">
+    <div class="appointment-form">
+      <h2>Book a Pet Appointment</h2>
+      <form>
+        <label for="pet_name">Pet Name:</label>
+        <input type="text" id="pet_name" name="pet_name" required>
+        
+        <label for="pet_type">Pet Type:</label>
+        <select id="pet_type" name="pet_type">
+          <option value="pitbull">Pitbull</option>
+          <option value="german shepherd">German Shepherd</option>
+          <option value="pug">Pug</option>
+          
+        </select>
+        
+        <label for="appointment_date">Appointment Date:</label>
+        <input type="date" id="appointment_date" name="appointment_date" required>
+        
+        <label for="appointment_time">Appointment Time:</label>
+        <input type="time" id="appointment_time" name="appointment_time" required>
+        
+        <button type="submit">Book Appointment</button>
+      </form>
+    </div>
+  </div>
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section about">
+          <h3>About Pet Paradise</h3>
+          <p>Pet Paradise is your one-stop destination for all your pet needs. We strive to provide the best care and products for your furry friends.</p>
+        </div>
+        <div class="footer-section links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="Home.html">Home</a></li>
+            <li><a href="r.dog food.html">Shop</a></li>
+            <li><a href="r.groom page.html">Services</a></li>
+            <li><a href="Contact us.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section contact">
+          <h3>Contact Us</h3>
+          <ul>
+            <li><span>Email:</span> info@petparadise.com</li>
+            <li><span>Phone:</span> +1 (555) 123-4567</li>
+            <li><span>Address:</span> 123 Pet Paradise Lane, City, Country</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2024 Pet Paradise | Designed by Tithi,Shivani,Rohit
+      </div>
+    </div>
+  </footer>
+  
+  </body>
+  </html>

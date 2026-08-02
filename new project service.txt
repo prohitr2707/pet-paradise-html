@@ -1,0 +1,73 @@
+<style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #4CAF50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      padding: 20px;
+    }
+    .service {
+      flex: 0 0 calc(33.333% - 20px);
+      margin: 10px;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      text-align: center;
+    }
+    .service img {
+      max-width: 100%;
+      border-radius: 5px;
+    }
+    .service h3 {
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pet Services</h1>
+  </header>
+  <div class="container">
+    <div class="service">
+      <img src="https://via.placeholder.com/150" alt="Service 1">
+      <h3>Dog Walking</h3>
+      <p>Our experienced walkers will take your dog for a stroll.</p>
+    </div>
+    <div class="service">
+      <img src="https://via.placeholder.com/150" alt="Service 2">
+      <h3>Pet Boarding</h3>
+      <p>Your pet will enjoy a comfortable stay in our boarding facility.</p>
+    </div>
+    <div class="service">
+      <img src="https://via.placeholder.com/150" alt="Service 3">
+      <h3>Pet Grooming</h3>
+      <p>Keep your pet looking their best with our grooming services.</p>
+    </div>
+    <div class="service">
+      <img src="https://via.placeholder.com/150" alt="Service 4">
+      <h3>Pet Sitting</h3>
+      <p>Our reliable sitters will take care of your pet while you're away.</p>
+    </div>
+    <div class="service">
+      <img src="https://via.placeholder.com/150" alt="Service 5">
+      <h3>Pet Training</h3>
+      <p>Teach your pet new tricks or improve their behavior with our training sessions.</p>
+    </div>
+    <div class="service">
+      <img src="https://via.placeholder.com/150" alt="Service 6">
+      <h3>Veterinary Care</h3>
+      <p>Our experienced veterinarians provide comprehensive care for your pet's health.</p>
+    </div>
+  </div>
+</body>
+</html>
